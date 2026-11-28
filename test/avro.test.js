@@ -34,7 +34,7 @@ test('a name is its URI, exact both ways', (t) => {
   t.is(avro.uriOf('pearFullSquare.myceliumValueAvro.record'), 'pear-full-square/mycelium-value-avro/record')
   t.is(avro.uriOf('org.apache.avro.Thing_1'), null, 'a name from elsewhere: no URI')
   t.is(avro.uriOf('Plain'), null)
-  t.exception(() => avro.fullnameOf('haiccing/node-1/x'), /data name/, 'a segment that is no data name')
+  t.exception(() => avro.fullnameOf('haiccing/peer-1/x'), /data name/, 'a segment that is no data name')
 })
 
 test('a value to bytes and back, single-object encoded', (t) => {
