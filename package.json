@@ -16,6 +16,6 @@
   },
   "status": "unknown",
   "pending": [
-    "Its AVRO binary encoding folded into mycelium-value; the module itself goes when its last user, SPLectral's server, is next built."
+    "Its AVRO encoding folded into mycelium-value; the module removed with SPLectral's stage 1."
   ]
 }
